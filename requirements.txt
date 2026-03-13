@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+scikit-learn
+joblib
+pandas
+numpy
+pytesseract
+opencv-python-headless
+google-generativeai
+firebase-admin
+python-multipart
+onnx
+skl2onnx

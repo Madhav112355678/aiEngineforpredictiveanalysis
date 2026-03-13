@@ -1,0 +1,92 @@
+{
+  "pension": {
+    "name_hi": "वृद्धावस्था पेंशन",
+    "fields": {
+      "age": {
+        "type": "number",
+        "min": 60,
+        "error_en": "Age must be 60 or above for pension",
+        "error_hi": "पेंशन के लिए आयु 60 वर्ष या अधिक होनी चाहिए"
+      },
+      "income": {
+        "type": "number",
+        "max": 300000,
+        "error_en": "Income must be below Rs 3 lakh",
+        "error_hi": "आय 3 लाख रुपये से कम होनी चाहिए"
+      },
+      "aadhaar": {
+        "type": "string",
+        "length": 12,
+        "error_en": "Aadhaar must be 12 digits",
+        "error_hi": "आधार 12 अंकों का होना चाहिए"
+      }
+    },
+    "required_docs": ["aadhaar", "income_cert", "bank_passbook", "age_proof"]
+  },
+  "income_cert": {
+    "name_hi": "आय प्रमाण पत्र",
+    "fields": {
+      "income": {
+        "type": "number",
+        "min": 0,
+        "error_en": "Income must be a positive number",
+        "error_hi": "आय एक सकारात्मक संख्या होनी चाहिए"
+      },
+      "aadhaar": {
+        "type": "string",
+        "length": 12,
+        "error_en": "Aadhaar must be 12 digits",
+        "error_hi": "आधार 12 अंकों का होना चाहिए"
+      }
+    },
+    "required_docs": ["aadhaar", "address_proof", "self_declaration"]
+  },
+  "caste_cert": {
+    "name_hi": "जाति प्रमाण पत्र",
+    "fields": {
+      "aadhaar": {
+        "type": "string",
+        "length": 12,
+        "error_en": "Aadhaar must be 12 digits",
+        "error_hi": "आधार 12 अंकों का होना चाहिए"
+      }
+    },
+    "required_docs": ["aadhaar", "father_caste_cert", "self_declaration"]
+  },
+  "driving_license": {
+    "name_hi": "ड्राइविंग लाइसेंस",
+    "fields": {
+      "age": {
+        "type": "number",
+        "min": 18,
+        "error_en": "Age must be 18 or above for driving license",
+        "error_hi": "ड्राइविंग लाइसेंस के लिए आयु 18 वर्ष या अधिक होनी चाहिए"
+      },
+      "aadhaar": {
+        "type": "string",
+        "length": 12,
+        "error_en": "Aadhaar must be 12 digits",
+        "error_hi": "आधार 12 अंकों का होना चाहिए"
+      }
+    },
+    "required_docs": ["aadhaar", "address_proof", "medical_cert", "photo"]
+  },
+  "pm_awas": {
+    "name_hi": "प्रधानमंत्री आवास योजना",
+    "fields": {
+      "income": {
+        "type": "number",
+        "max": 600000,
+        "error_en": "Income must be below Rs 6 lakh for PM Awas",
+        "error_hi": "पीएम आवास के लिए आय 6 लाख रुपये से कम होनी चाहिए"
+      },
+      "aadhaar": {
+        "type": "string",
+        "length": 12,
+        "error_en": "Aadhaar must be 12 digits",
+        "error_hi": "आधार 12 अंकों का होना चाहिए"
+      }
+    },
+    "required_docs": ["aadhaar", "income_cert", "land_document", "bank_passbook"]
+  }
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# ML Models (generated)
+model.pkl
+model.onnx
+
+# OS generated files
+.DS_Store
+Thumbs.db
